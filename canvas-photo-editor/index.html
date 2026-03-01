@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PhotoEditor — Nowoczesny edytor zdjęć</title>
+
+  <meta name="description" content="Nowoczesny edytor zdjęć online.">
+  <meta name="author" content="PhotoEditor">
+
+  <link rel="stylesheet" href="styles/style.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">PhotoEditor</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="editor.html">Edytor</a></li>
+      <li><a href="gallery.html">Moje Edycje</a></li>
+    </ul>
+  </nav>
+
+  <!-- TŁO -->
+  <div class="home-background">
+    <div class="bg-shape s1"></div>
+    <div class="bg-shape s2"></div>
+    <div class="bg-shape s3"></div>
+    <div class="bg-shape s4"></div>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero-premium">
+    <div class="hero-light"></div>
+
+    <h1 class="hero-title">
+      Stwórz swój <span>niepowtarzalny styl</span>
+    </h1>
+
+    <p class="hero-subtitle">
+      Profesjonalny edytor zdjęć z pełną kontrolą nad obrazem.
+    </p>
+  </header>
+
+  <!-- FEATURES WYŻEJ -->
+  <section class="features features-compact">
+
+    <article class="feature-card">
+      <h3>Zaawansowana edycja</h3>
+      <p>Pełna kontrola nad światłem i kolorem.</p>
+    </article>
+
+    <article class="feature-card">
+      <h3>Widok oryginał / edycja</h3>
+      <p>Porównanie w czasie rzeczywistym.</p>
+    </article>
+
+    <article class="feature-card">
+      <h3>Własne presety</h3>
+      <p>Zapisuj swoje style.</p>
+    </article>
+
+    <article class="feature-card">
+      <h3>Historia edycji</h3>
+      <p>widok osobistej galerii unoszących się wspomnień</p>
+    </article>
+
+  </section>
+
+  <!-- PANEL LOGOWANIA -->
+  <section class="login-section">
+
+    <h2>Zaloguj się, aby rozpocząć edycję</h2>
+
+    <div class="login-box">
+      <input type="text" id="loginInput" placeholder="Login">
+      <input type="password" id="passwordInput" placeholder="Hasło">
+
+      <div class="login-buttons">
+        <button id="loginBtn">Zaloguj</button>
+        <button id="registerBtn">Zarejestruj</button>
+      </div>
+    </div>
+
+  </section>
+
+  <script src="src/home.js" defer></script>
+
+</body>
+</html>

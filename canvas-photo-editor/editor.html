@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>PhotoEditor</title>
+<link rel="stylesheet" href="../styles/style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+  <div class="nav-logo">PhotoEditor</div>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="editor.html" class="active">Edytor</a></li>
+    <li><a href="../gallery.html">Moje Edycje</a></li>
+  </ul>
+</nav>
+
+<main class="editor-layout">
+<aside class="editor-panel">
+
+<h2>Professional Panel</h2>
+
+<section class="control-group">
+<h3>Wczytaj zdjęcie</h3>
+<label class="upload-box">
+<input id="fileInput" type="file" accept="image/*">
+<div class="upload-content">⬆ Kliknij, aby dodać zdjęcie</div>
+</label>
+</section>
+
+<section class="control-group">
+  <h3>Moje presety</h3>
+
+  <div class="preset-save-row">
+    <input type="text" id="presetNameInput" placeholder="Nazwa presetu">
+    <button id="saveUserPresetBtn">Zapisz</button>
+  </div>
+
+  <div id="userPresetList"></div>
+</section>
+
+<section class="control-group">
+<h3>Basic</h3>
+
+<div class="range-wrapper">
+  <label>Exposure</label>
+  <input id="exposure" type="range" min="-100" max="100" value="0">
+  <div class="range-zero-line"></div>
+</div>
+</div>
+<div class="range-wrapper">
+<label>Contrast</label>
+<input id="contrast" type="range" min="-100" max="100" value="0">
+<div class="range-zero-line"></div>
+</div>
+<div class="range-wrapper">
+<label>Highlights</label>
+<input id="highlights" type="range" min="-100" max="100" value="0">
+<div class="range-zero-line"></div>
+</div>
+<div class="range-wrapper">
+<label>Shadows</label>
+<input id="shadows" type="range" min="-100" max="100" value="0">
+<div class="range-zero-line"></div>
+</div>
+<div class="range-wrapper">
+<label>Whites</label>
+<input id="whites" type="range" min="-100" max="100" value="0">
+<div class="range-zero-line"></div>
+</div>
+<div class="range-wrapper">
+<label>Blacks</label>
+<input id="blacks" type="range" min="-100" max="100" value="0">
+<div class="range-zero-line"></div>
+</div>
+<div class="range-wrapper">
+<label>Temperature</label>
+<input id="temperature" type="range" min="-100" max="100" value="0">
+<div class="range-zero-line"></div>
+</div>
+<div class="range-wrapper">
+<label>Tint</label>
+<input id="tint" type="range" min="-100" max="100" value="0">
+<div class="range-zero-line"></div>
+</div>
+<div class="range-wrapper">
+<label>Vibrance</label>
+<input id="vibrance" type="range" min="-100" max="100" value="0">
+<div class="range-zero-line"></div>
+</div>
+<div class="range-wrapper">
+<label>Saturation</label>
+<input id="saturation" type="range" min="-100" max="100" value="0">
+<div class="range-zero-line"></div>
+</div>
+</section>
+
+<!-- ================= HSL PANEL ================= -->
+
+<section class="control-group">
+<h3>HSL Panel</h3>
+
+<!-- RED -->
+<h4>Red</h4>
+<input id="hslRedHue" type="range" min="-0.5" max="0.5" step="0.01" value="0">
+<input id="hslRedSat" type="range" min="-1" max="1" step="0.01" value="0">
+<input id="hslRedLum" type="range" min="-1" max="1" step="0.01" value="0">
+
+<!-- ORANGE -->
+<h4>Orange</h4>
+<input id="hslOrangeHue" type="range" min="-0.5" max="0.5" step="0.01" value="0">
+<input id="hslOrangeSat" type="range" min="-1" max="1" step="0.01" value="0">
+<input id="hslOrangeLum" type="range" min="-1" max="1" step="0.01" value="0">
+
+<!-- YELLOW -->
+<h4>Yellow</h4>
+<input id="hslYellowHue" type="range" min="-0.5" max="0.5" step="0.01" value="0">
+<input id="hslYellowSat" type="range" min="-1" max="1" step="0.01" value="0">
+<input id="hslYellowLum" type="range" min="-1" max="1" step="0.01" value="0">
+
+<!-- GREEN -->
+<h4>Green</h4>
+<input id="hslGreenHue" type="range" min="-0.5" max="0.5" step="0.01" value="0">
+<input id="hslGreenSat" type="range" min="-1" max="1" step="0.01" value="0">
+<input id="hslGreenLum" type="range" min="-1" max="1" step="0.01" value="0">
+
+<!-- AQUA -->
+<h4>Aqua</h4>
+<input id="hslAquaHue" type="range" min="-0.5" max="0.5" step="0.01" value="0">
+<input id="hslAquaSat" type="range" min="-1" max="1" step="0.01" value="0">
+<input id="hslAquaLum" type="range" min="-1" max="1" step="0.01" value="0">
+
+<!-- BLUE -->
+<h4>Blue</h4>
+<input id="hslBlueHue" type="range" min="-0.5" max="0.5" step="0.01" value="0">
+<input id="hslBlueSat" type="range" min="-1" max="1" step="0.01" value="0">
+<input id="hslBlueLum" type="range" min="-1" max="1" step="0.01" value="0">
+
+<!-- PURPLE -->
+<h4>Purple</h4>
+<input id="hslPurpleHue" type="range" min="-0.5" max="0.5" step="0.01" value="0">
+<input id="hslPurpleSat" type="range" min="-1" max="1" step="0.01" value="0">
+<input id="hslPurpleLum" type="range" min="-1" max="1" step="0.01" value="0">
+
+<!-- MAGENTA -->
+<h4>Magenta</h4>
+<input id="hslMagentaHue" type="range" min="-0.5" max="0.5" step="0.01" value="0">
+<input id="hslMagentaSat" type="range" min="-1" max="1" step="0.01" value="0">
+<input id="hslMagentaLum" type="range" min="-1" max="1" step="0.01" value="0">
+
+</section>
+
+<!-- Reszta bez zmian -->
+
+<section class="control-group">
+<h3>Tone Curve</h3>
+<label>Curve Strength</label>
+<input id="curveStrength" type="range" min="0" max="1" step="0.01" value="0">
+</section>
+
+
+<section class="control-group">
+<h3>Vignette</h3>
+<label>Amount</label>
+<input id="vignetteAmount" type="range" min="0" max="1" step="0.01" value="0">
+<label>Feather</label>
+<input id="vignetteFeather" type="range" min="0" max="1" step="0.01" value="0.5">
+</section>
+
+<section class="control-group">
+<h3>Grain</h3>
+<label>Amount</label>
+<input id="grainAmount" type="range" min="0" max="0.5" step="0.01" value="0">
+<label>Size</label>
+<input id="grainSize" type="range" min="1" max="10" step="1" value="2">
+</section>
+
+
+
+
+<div class="control-buttons">
+<button id="resetBtn">Reset</button>
+<button id="downloadBtn">Pobierz</button>
+</div>
+
+</aside>
+
+<section class="canvas-area">
+<div class="canvas-box">
+<div class="canvas-label">ORYGINAŁ</div>
+<canvas id="originalCanvas"></canvas>
+</div>
+<div class="canvas-box">
+<div class="canvas-label">EDYTOWANE</div>
+<canvas id="editedCanvas"></canvas>
+</div>
+</section>
+
+</main>
+
+<script type="module" src="../src/main.js"></script>
+</body>
+</html>

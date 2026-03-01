@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moje Edycje — Galeria</title>
+
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+
+<body>
+
+<nav class="navbar">
+  <div class="nav-logo">PhotoEditor</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="editor.html">Edytor</a></li>
+    <li><a href="gallery.html" class="active">Moje Edycje</a></li>
+  </ul>
+</nav>
+
+<section class="gallery-hero-premium">
+  <div class="gallery-hero-light"></div>
+  <h1 class="gallery-hero-title">
+    Twoje <span>unikalne edycje</span>
+  </h1>
+  <p class="gallery-hero-subtitle">
+    Twoja osobista galeria unoszących się wspomnień
+  </p>
+</section>
+
+  <div id="bubbleField" class="bubble-field"></div>
+
+  
+
+<div id="imageModal" class="modal">
+  <span class="close-modal">✕</span>
+  <img id="modalImage" class="modal-image" />
+</div>
+
+<script type="module" src="src/gallery.js"></script>
